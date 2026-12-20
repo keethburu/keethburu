@@ -1,6 +1,4 @@
-# Johannes Buchmann
-
-Operations executive working at the intersection of technology, business transformation and AI.
+Working at the intersection of technology, business transformation and AI.
 
 My interests centre on how organisations can fundamentally change the way they operate through automation, intelligent systems and increasingly autonomous execution.
 
